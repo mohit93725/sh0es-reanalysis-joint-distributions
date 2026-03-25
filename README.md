@@ -38,6 +38,28 @@ Typical files used by the notebook include:
 - likelihood/design matrix files,
 - distance tables such as `distall.dat` and related inputs.
 
+## Related Paper / Citation
+
+If you use this repository, please cite the related paper:
+
+**Mohit K. Sharma, Leandros Perivolaropoulos, and M. Sami**  
+*Multi-Parameter Transitions in Cosmological Calibrators: A Resolution to the Hubble Tension from SH0ES Data Analysis*  
+May 2, 2025  
+ArXiv: `2504.19807 [astro-ph.CO]`
+
+### BibTeX
+
+```bibtex
+@article{sharma2025multiparameter,
+  title={Multi-Parameter Transitions in Cosmological Calibrators: A Resolution to the Hubble Tension from SH0ES Data Analysis},
+  author={Sharma, Mohit K. and Perivolaropoulos, Leandros and Sami, M.},
+  year={2025},
+  eprint={2504.19807},
+  archivePrefix={arXiv},
+  primaryClass={astro-ph.CO}
+}
+```
+
 ## Requirements
 
 The notebook uses Python with scientific computing libraries such as:
@@ -70,9 +92,9 @@ jupyter notebook SH0ES_Re_analysis_Joint_Analysis.ipynb
 - The current notebook uses local absolute file paths, so these may need to be changed before running on another machine.
 - This repository is intended for reproducible exploration and further scientific inspection of SH0ES parameter behavior under split-distance models.
 
-## Suggested Citation / Acknowledgement
+## Acknowledgement
 
-If you use this repository, please also acknowledge the original SH0ES/Pantheon+ data release from:
+Please also acknowledge the original SH0ES/Pantheon+ data release:
 
 - [PantheonPlusSH0ES/DataRelease](https://github.com/PantheonPlusSH0ES/DataRelease)
 
